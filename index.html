@@ -162,6 +162,25 @@
   footer a{color:#fff}
   footer .tag{color:#fff;font-weight:700;font-style:italic;text-transform:uppercase;margin-top:14px}
   .foot-note{margin-top:28px;padding-top:20px;border-top:1px solid rgba(255,255,255,.16);font-size:.85rem;color:#8f8f8f;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  @media(max-width:480px){
+    nav.main{gap:6px}
+    nav.main a{font-size:.64rem;letter-spacing:.02em}
+    nav.main a.btn{padding:7px 12px}
+  }
+  /* Routes */
+  .route-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:42px}
+  @media(max-width:880px){.route-grid{grid-template-columns:1fr;max-width:520px;margin-left:auto;margin-right:auto}}
+  .route{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+  .route-map{display:block;background:#000;line-height:0}
+  .route-map img{width:100%;height:auto;aspect-ratio:1600/2263;object-fit:cover;transition:opacity .15s ease}
+  .route-map:hover img{opacity:.9}
+  .route-body{padding:26px 26px 30px;display:flex;flex-direction:column;gap:14px;flex:1}
+  .route .dist{font-weight:800;font-style:italic;font-size:2.2rem;color:var(--pink);line-height:1}
+  .route .dist small{font-size:.9rem;letter-spacing:.2em;color:var(--ink)}
+  .route h3{letter-spacing:.18em;font-size:.95rem;color:var(--ink)}
+  .route .btn{text-align:center;margin-top:auto}
+  .route .pdf{font-weight:700;color:var(--pink-dark);text-align:center;font-size:.92rem}
+  .route .pdf:hover{color:var(--pink)}
 </style>
 </head>
 <body>
@@ -173,6 +192,7 @@
     </a>
     <nav class="main">
       <a href="#races">The Races</a>
+      <a href="#routes">Routes</a>
       <a href="#race-day">Race Day</a>
       <a href="#kenmare">Kenmare</a>
       <a href="#faq">FAQ</a>
@@ -244,6 +264,49 @@
       </div>
     </div>
     <p class="early-note">Save <strong>€5</strong> with early-bird entry. Available until <strong>30 November 2026</strong>.</p>
+  </div>
+</section>
+
+<section id="routes">
+  <div class="wrap">
+    <p class="script">Know your course</p>
+    <h2 class="big">The routes.</h2>
+    <p style="font-weight:700">All three routes start and finish in Kenmare. Tap a map to see it full size.</p>
+    <div class="route-grid">
+      <div class="route">
+        <a class="route-map" href="assets/routes/kenmare-half-marathon-route-1600.webp" target="_blank" rel="noopener" aria-label="Open the Half Marathon route map full size">
+          <img src="assets/routes/kenmare-half-marathon-route-800.webp" srcset="assets/routes/kenmare-half-marathon-route-800.webp 800w, assets/routes/kenmare-half-marathon-route-1600.webp 1600w" sizes="(max-width:880px) 92vw, 360px" width="800" height="1132" loading="lazy" alt="Kenmare Half Marathon route map: start and finish in Kenmare town, with km markers 1, 4, 9, 12, 15, 17 and 19">
+        </a>
+        <div class="route-body">
+          <div class="dist">21.1<small>KM</small></div>
+          <h3>Half Marathon route</h3>
+          <a class="btn" href="https://www.plotaroute.com/route/3388134" target="_blank" rel="noopener">View detailed route</a>
+          <a class="pdf" href="assets/routes/kenmare-half-marathon-route.pdf" target="_blank" rel="noopener">Download route map (PDF)</a>
+        </div>
+      </div>
+      <div class="route">
+        <a class="route-map" href="assets/routes/kenmare-10km-route-1600.webp" target="_blank" rel="noopener" aria-label="Open the 10K route map full size">
+          <img src="assets/routes/kenmare-10km-route-800.webp" srcset="assets/routes/kenmare-10km-route-800.webp 800w, assets/routes/kenmare-10km-route-1600.webp 1600w" sizes="(max-width:880px) 92vw, 360px" width="800" height="1132" loading="lazy" alt="Kenmare 10km route map: start and finish in Kenmare town, with km markers 1, 3, 4, 6 and 8">
+        </a>
+        <div class="route-body">
+          <div class="dist">10<small>KM</small></div>
+          <h3>10K route</h3>
+          <a class="btn" href="https://www.plotaroute.com/route/3388139" target="_blank" rel="noopener">View detailed route</a>
+          <a class="pdf" href="assets/routes/kenmare-10km-route.pdf" target="_blank" rel="noopener">Download route map (PDF)</a>
+        </div>
+      </div>
+      <div class="route">
+        <a class="route-map" href="assets/routes/kenmare-5km-route-1600.webp" target="_blank" rel="noopener" aria-label="Open the 5K route map full size">
+          <img src="assets/routes/kenmare-5km-route-800.webp" srcset="assets/routes/kenmare-5km-route-800.webp 800w, assets/routes/kenmare-5km-route-1600.webp 1600w" sizes="(max-width:880px) 92vw, 360px" width="800" height="1132" loading="lazy" alt="Kenmare 5km route map: start and finish in Kenmare town, turning at 2.5km">
+        </a>
+        <div class="route-body">
+          <div class="dist">5<small>KM</small></div>
+          <h3>5K route</h3>
+          <a class="btn" href="https://www.plotaroute.com/route/3496525" target="_blank" rel="noopener">View detailed route</a>
+          <a class="pdf" href="assets/routes/kenmare-5km-route.pdf" target="_blank" rel="noopener">Download route map (PDF)</a>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -324,7 +387,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-q">Where can I see the routes?<span class="plus">+</span></button>
-        <div class="faq-a"><p>Route details for all three distances will be published here ahead of the event.</p></div>
+        <div class="faq-a"><p>The Half Marathon, 10K and 5K routes are now live — see <a href="#routes">the routes</a> for each map, a downloadable PDF and a link to the detailed route.</p></div>
       </div>
       <div class="faq-item">
         <button class="faq-q">Is there a minimum age or a cut-off time?<span class="plus">+</span></button>
